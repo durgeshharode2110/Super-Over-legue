@@ -1,0 +1,25 @@
+.project-bg{
+    background-color:  #0f172a;
+    height:100vh;
+    padding:20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.league-heading{
+    color:#f8fafc;
+    font-size:30px;
+    font-weight:bold;
+    font-family: "roboto";
+}
+.img-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+.image-size{
+    height:200px;
+    width:200px;
+}
